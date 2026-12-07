@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:0ea5e9&height=200&section=header&text=Aasritha%20Koganti&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Data%20Science%20%7C%20Research%20%7C%20B.Tech%20AI%20%26%20DS&descAlignY=60&descSize=18&descColor=93c5fd" />
+![Aasritha Koganti](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:0ea5e9&height=200&section=header&text=Aasritha%20Koganti&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20%7C%20Data%20Science%20%7C%20Research&descAlignY=60&descSize=18&descColor=93c5fd)
 
 </div>
 
