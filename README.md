@@ -78,11 +78,10 @@ I'm always interested in discussing innovative ideas, collaborating on projects,
 
 [![Gmail](https://img.shields.io/badge/Gmail-kaasritha.27%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a)](mailto:kaasritha.27@gmail.com)
 
-&nbsp;
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aasritha%20Koganti-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a)](https://www.linkedin.com/in/aasritha-koganti-15b1b3343/)
 
-&nbsp;
 
 [![GitHub](https://img.shields.io/badge/GitHub-aasritha602-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a)](https://github.com/aasritha602)
 
