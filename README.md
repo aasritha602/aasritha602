@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:0ea5e9&height=200&section=header&text=Aasritha%20Koganti&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20Data%20Science%20%7C%20Software%20Development%20%7C%20Engineering%20Research&descAlignY=60&descSize=16&descColor=93c5fd" />
+<h1>Aasritha Koganti</h1>
 
 </div>
 
